@@ -139,7 +139,17 @@ My role involved analysing user needs and helping define system requirements and
 
 ## Agile Team Charter
 
-**Evidence:** [View my Agile Team Charter](https://github.com/Lalela-Lithabile/Lalela-Lithabile.github.io/blob/main/PRP3.TEAM.CHARTER.1.docx)
+**Evidence: Agile Team Charter**
+
+[View the full Agile Team Charter (PDF)](PRP3.TEAM.CHARTER.1.pdf)
+
+![Agile Team Charter - Page 1](Charter1.png)
+
+![Agile Team Charter - Page 2](Charter2.png)
+
+![Agile Team Charter - Page 3](Charter3.png)
+
+![Agile Team Charter - Page 4](Charter4.png)
 
 The Agile Team Charter outlines the purpose of GugsLocalConnect, the team's vision, roles and responsibilities, shared values, communication methods, project goals, milestones, and team agreements. It establishes a common understanding of how team members should collaborate and work towards developing a platform that connects residents with local businesses and service providers.
 
